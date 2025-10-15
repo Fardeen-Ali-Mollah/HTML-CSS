@@ -1,0 +1,23 @@
+.outter{
+    height: 535px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: chartreuse;
+}
+.inner:hover{
+    background-color: coral;
+    transition: 1s ease-in-out;
+    transform: scale(1.3);
+}
